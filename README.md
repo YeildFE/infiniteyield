@@ -1,4 +1,4 @@
-# Infinite Yield FE v7.0 — Modular Edition
+# Infinite Yield FE v7.1 — Modular Edition
 
 The single-file **Infinite Yield** admin script (originally one 13,844-line Lua file,
 ~507 KB) split into **28 focused modules** that behave like the original. The split
@@ -12,14 +12,14 @@ itself changed nothing; every change made since is additive and listed below.
 > 1. **GUI command list synced with the registered commands** — 12 commands that were
 >    registered but never listed were added to the `CMDs` table, and the dead
 >    `animsunanchored / freezeua` entry was corrected to `freezeunanchored / freezeua`
->    (+13 / −1 lines). The list now shows every registered command, and later v7.0.0
+>    (+13 / −1 lines). The list now shows every registered command, and later v7.1.0
 >    rows brought it to 0 missing / 0 dead against the registrations.
 > 2. **Command search index** — the suggestion list matches registered names, aliases
 >    and tooltip descriptions, not just the text printed on the row, so typing `nofly`,
 >    `sinfo`, `setwp`… finds the command those aliases belong to; the prefix typed in
 >    the command bar (`;esp`) is accepted too, and the scroll area is refreshed after
 >    layout (+111 / −1 lines).
-> 3. **v7.0.0 commands** — twelve new commands (`search`, `bind`, `unbind`, `binds`,
+> 3. **v7.1.0 commands** — twelve new commands (`search`, `bind`, `unbind`, `binds`,
 >    `setprefix`, `nonotify`, `exportwaypoints`, `importwaypoints`, `stats`,
 >    `listaliases`, `aimlock`, `unaimlock`), new aliases (`bring`, `hide`, `unhide`,
 >    `gotomodeldelay`) and the notification mute flag in
