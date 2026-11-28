@@ -1,7 +1,27 @@
-currentVersion = "7.0.0"
+local HttpService = game:GetService("HttpService")
 
-ScaledHolder = Instance.new("Frame")
-Scale = Instance.new("UIScale")
+local VERSION_URL = "https://raw.githubusercontent.com/YeildFE/infiniteyield/refs/heads/master/version"
+
+local function fetchCurrentVersion()
+    local ok, result = pcall(function()
+        return HttpService:GetAsync(VERSION_URL)
+    end)
+
+    if ok then
+        local data = HttpService:JSONDecode(result)
+        if data and data.Version then
+            return data.Version
+        end
+    end
+
+    warn("Could not fetch version, falling back to default.")
+    return "0.0.0"
+end
+
+local currentVersion = fetchCurrentVersion()
+
+local ScaledHolder = Instance.new("Frame")
+local Scale = Instance.new("UIScale")
 Holder = Instance.new("Frame")
 Title = Instance.new("TextLabel")
 Dark = Instance.new("Frame")
@@ -210,7 +230,7 @@ Title.Size = UDim2.new(0, 250, 0, 20)
 Title.TextScaled = true
 Title.Font = Enum.Font.SourceSans
 Title.TextSize = 18
-Title.Text = "Infinite Yield FE v" .. currentVersion
+Title.Text = "Infinite Yield Modular FE v" .. currentVersion
 
 do
 	local emoji = ({
@@ -625,7 +645,7 @@ Credits.Position = UDim2.new(0, 0, 0.9, 30)
 Credits.Size = UDim2.new(0, 250, 0, 20)
 Credits.Font = Enum.Font.SourceSansLight
 Credits.FontSize = Enum.FontSize.Size14
-Credits.Text = "Edge // Moon // Peyton // Equss"
+Credits.Text = "Edge // Moon // Peyton // Equs"
 Credits.TextColor3 = Color3.new(1, 1, 1)
 Credits.ZIndex = 10
 

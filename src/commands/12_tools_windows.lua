@@ -49,7 +49,7 @@ addcmd('oldconsole',{},function(args, speaker)
 	-- Thanks wally!!
 	notify("Loading",'Hold on a sec')
 	local _, str = pcall(function()
-		return game:HttpGet("https://raw.githubusercontent.com/corecommit/backup/refs/heads/main/console.lua", true)
+		return game:HttpGet("https://raw.githubusercontent.com/infyiff/backup/refs/heads/main/console.lua", true)
 	end)
 
 	local s, e = loadstring(str)
@@ -71,17 +71,17 @@ end)
 
 addcmd("explorer", {"dex"}, function(args, speaker)
 	notify("Loading Dex Explorer", "Hold on a sec")
-	loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/wooxps/dex-explorer/main/loader.lua"))()
 end)
 
 addcmd('olddex', {'odex'}, function(args, speaker)
 	notify('Loading old explorer', 'Hold on a sec')
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/corecommit/backup/refs/heads/main/dex.lua"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/infyiff/backup/refs/heads/main/dex.lua"))()
 end)
 
 addcmd('remotespy',{'rspy'},function(args, speaker)
 	notify("Loading remote spy",'Hold on a sec')
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/corecommit/backup/refs/heads/main/SimpleSpyV3/main.lua"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/infyiff/backup/refs/heads/main/SimpleSpyV3/main.lua"))()
 end)
 
 addcmd('cobalt',{'cspy'},function(args, speaker)
@@ -91,7 +91,7 @@ end)
 
 addcmd('audiologger',{'alogger'},function(args, speaker)
 	notify("Loading",'Hold on a sec')
-	loadstring(game:HttpGet(('https://raw.githubusercontent.com/corecommit/backup/refs/heads/main/audiologger.lua'),true))()
+	loadstring(game:HttpGet(('https://raw.githubusercontent.com/infyiff/backup/refs/heads/main/audiologger.lua'),true))()
 end)
 
 local loopgoto = nil
