@@ -1,24 +1,4 @@
-local HttpService = game:GetService("HttpService")
-
-local VERSION_URL = "https://raw.githubusercontent.com/YeildFE/infiniteyield/refs/heads/master/version"
-
-local function fetchCurrentVersion()
-    local ok, result = pcall(function()
-        return HttpService:GetAsync(VERSION_URL)
-    end)
-
-    if ok then
-        local data = HttpService:JSONDecode(result)
-        if data and data.Version then
-            return data.Version
-        end
-    end
-
-    warn("Could not fetch version, falling back to default.")
-    return "0.0.0"
-end
-
-local currentVersion = fetchCurrentVersion()
+local currentVersion = "7.1.0"
 
 local ScaledHolder = Instance.new("Frame")
 local Scale = Instance.new("UIScale")
@@ -230,7 +210,7 @@ Title.Size = UDim2.new(0, 250, 0, 20)
 Title.TextScaled = true
 Title.Font = Enum.Font.SourceSans
 Title.TextSize = 18
-Title.Text = "Infinite Yield Modular FE v" .. currentVersion
+Title.Text = "IY Modular FE v" .. currentVersion
 
 do
 	local emoji = ({
